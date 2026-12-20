@@ -1,112 +1,24 @@
-# Operating systems and editors
-.DS_Store
-._*
-Thumbs.db
-*~
-*.swp
-*.swo
-.idea/
-.vscode/
+# Only the research materials listed below are shared.
+*
+!/.gitignore
+!/CITATION.cff
+!/LICENSE
+!/README.md
+!/renv.lock
 
-# Secrets and local configuration
-.env
-.env.*
-!.env.example
-.Renviron
-*.pem
-*.key
+!/Analysis/
+!/Analysis/Analysis.R
 
-# R and RStudio
-.Rhistory
-.Rapp.history
-.RData
-.RDataTmp
-.Ruserdata
-.Rproj.user/
-renv/library/
-renv/local/
-renv/python/
-renv/staging/
-packrat/
-*.Rcheck/
-/*.tar.gz
-RachelThesis.Rproj
+!/Figures/
+!/Figures/Figure-01-Apparatus.afdesign
+!/Figures/Figure-01-Apparatus.jpg
+!/Figures/Figure-02-Individual-Demand.afdesign
+!/Figures/Figure-02-Individual-Demand.jpg
+!/Figures/Figure-03-Aggregate-Demand.jpeg
+!/Figures/Figure-04-Individual-Response-Output.jpeg
+!/Figures/Figure-05-Aggregate-Response-Output.jpeg
 
-# Python and Jupyter
-.venv/
-venv/
-env/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.ipynb_checkpoints/
-
-# Quarto, knitr, and generated analysis outputs
-.quarto/
-*_cache/
-*_files/
-*.utf8.md
-*.knit.md
-/Analysis/*.html
-/Analysis/*.pdf
-/Analysis/output/
-/output/
-/results/
-/tmp/
-/Code/figure/
-/Code/table/
-
-# Research data: obtain the source data from the article supplementary material
-/data/
-/Data/
-/raw_data/
-/raw-data/
-/private_data/
-/private-data/
-/Analysis/Table1.csv
-/Code/dat.csv
-*.sav
-*.por
-*.sas7bdat
-*.dta
-
-# Private drafts and correspondence
-/Manuscript/
-/manuscript/
-/Drafts/
-/drafts/
-/Private/
-/private/
-/Correspondence/
-/correspondence/
-*response-to-reviewers*
-*response to reviewers*
-
-# Survey exports and Qualtrics materials
-/Qualtrics/
-/qualtrics/
-*Qualtrics*
-*_qualtrics.*
-*.qsf
-
-# Literature libraries and downloaded articles
-/Literature/
-/literature/
-/References/
-/references/
-*.enl
-*.ris
-*.nbib
-*.bib.bak
-
-# Administrative and financial records
-/Receipts/
-/receipts/
-/Invoices/
-/invoices/
-
-# Local publication and analysis working files
-/Code/
-/fpsyg-14-1158365.pdf
+!/Presentation/
+!/Presentation/SQAB 2023/
+!/Presentation/SQAB 2023/Abstract.docx
+!/Presentation/SQAB 2023/Poster.pptx

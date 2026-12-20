@@ -1,6 +1,0 @@
-# Direct dependencies for Analysis/analysis_Py.py and analysis_Py.ipynb.
-# Use Python 3.10 or later. Transitive dependencies are intentionally unpinned.
-numpy>=1.26,<3
-pandas>=2.2,<3
-scipy>=1.12,<2
-jupyterlab>=4.2,<5
